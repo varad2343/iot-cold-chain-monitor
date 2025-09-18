@@ -1,0 +1,5 @@
+{
+  "name": "IoT Cold Chain Monitoring Dashboard",
+  "description": "A real-time dashboard for monitoring temperature, humidity, and shock for vaccine transportation, featuring live alerts and AI-powered recommendations.",
+  "requestFramePermissions": []
+}
