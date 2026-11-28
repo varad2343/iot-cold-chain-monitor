@@ -21,7 +21,7 @@ const App: React.FC = () => {
 
   const tempStatus = getStatus(currentData.temperature, 2, 8);
   const humidityStatus = getStatus(currentData.humidity, 30, 70);
-  const shockStatus = getStatus(currentData.shock, 0, 0.8);
+  const shockStatus: Status = currentData.shock > 0.8 ? 'danger' : currentData.shock > 0.6 ? 'warning' : 'safe';
 
   const handleGetRecommendation = (alert: Alert) => {
     setActiveAlert(alert);
